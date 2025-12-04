@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/test-womapp-header/static/css/main.b64ee7e0.css",
+    "main.js": "/test-womapp-header/static/js/main.47c20c72.js",
+    "index.html": "/test-womapp-header/index.html",
+    "main.b64ee7e0.css.map": "/test-womapp-header/static/css/main.b64ee7e0.css.map",
+    "main.47c20c72.js.map": "/test-womapp-header/static/js/main.47c20c72.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b64ee7e0.css",
+    "static/js/main.47c20c72.js"
+  ]
+}
